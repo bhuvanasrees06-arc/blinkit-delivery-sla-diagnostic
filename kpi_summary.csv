@@ -1,0 +1,2 @@
+total_orders,delivered_orders,cancelled_orders,on_time_orders,compliance_pct,avg_delivery_minutes
+6000,5616,384,4437,79.01,9.26
